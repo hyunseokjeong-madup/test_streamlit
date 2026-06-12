@@ -2,9 +2,9 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Test Streamlit App", page_icon="🧪")
+st.set_page_config(page_title="Madup Streamlit Demo", page_icon="🧪")
 
-st.title("🧪 Test Streamlit App")
+st.title("🧪 Madup Streamlit Demo")
 st.caption("테스트용 데모 앱")
 
 # --- Sidebar ---
